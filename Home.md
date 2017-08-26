@@ -1,5 +1,5 @@
 Welcome to the openvr_survivor wiki!
-#usage
+# usage
 1. install vs2015/vs2017 and [cmake-gui](https://cmake.org/download/).
 2. git clone https://github.com/HelenXR/openvr_survivor.git
 3. cmake-gui configure:
